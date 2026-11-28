@@ -78,3 +78,19 @@ footer{color:#526974}.method-group code{font-size:11.5px}
 .choice-card:before{border-color:#718b99}
 @media(min-width:1500px){.method-group code{font-size:12px}}
 @media(min-width:1024px){.methods{max-height:calc(100dvh - 160px)}}
+
+/* Erweiterung innerhalb des vorhandenen Kapitels 1.4.5 – keine zusätzliche Lernstation */
+.bst-chapter-intro{max-width:1230px;margin:20px auto 30px;padding:0 18px}
+.bst-chapter-intro.hidden{display:none!important}
+.bst-chapter-head,.bst-chapter-bottom{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 26px;box-shadow:var(--shadow)}
+.bst-chapter-head h2{margin:8px 0 12px;font-size:clamp(21px,3vw,29px)}
+.bst-chapter-head p{max-width:920px;margin:0 0 12px}
+.bst-chapter-stages{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0 12px}
+.bst-chapter-stages span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--canvas);font-size:13px}
+.bst-chapter-stages .current{background:#fcead9;color:#87451c;border-color:#ebc3a2;font-weight:750}
+.bst-chapter-head .bst-visit{color:var(--muted);font-size:13px;margin-bottom:0}
+#bstFrame{display:block;width:100%;height:1100px;border:1px solid var(--line);border-radius:var(--radius);margin-top:14px;background:#fff}
+.bst-chapter-bottom{margin-top:14px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.bst-chapter-bottom p{margin:0}
+.bst-chapter-bottom button{background:var(--teal);color:#fff;border-color:var(--teal)}
+@media(max-width:650px){.bst-chapter-intro{padding:0 10px}.bst-chapter-head,.bst-chapter-bottom{padding:16px}}
