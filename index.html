@@ -32,6 +32,7 @@
         <button class="tab" data-filter="traversal">1.4.4 Traversierungen</button>
         <button class="tab" data-filter="bst">1.4.5 Binäre Suchbäume</button>
         <button class="tab" data-filter="bst2">1.4.6 Verändern &amp; Effizienz</button>
+        <a class="q146-nav-link" href="code-labor-146.html">↳ Code-Labor: Löschen</a>
         <button class="tab" data-filter="trie">1.4.7 Trie – Präfixbäume</button>
         <button class="tab" data-filter="review">Gesamtsicherung</button>
       </div>
@@ -40,17 +41,6 @@
   <div class="diagnostic-nav"><button class="tab diag-tab" data-diagnostic="start"><span class="check-dot" aria-hidden="true"></span>Startcheck</button><button class="tab diag-tab" data-diagnostic="end"><span class="check-dot end" aria-hidden="true"></span>Kompetenzcheck <span aria-hidden="true">↗</span></button></div>
 </nav>
 <section id="diagnostic" class="diagnostic hidden" aria-label="Lerncheck"></section>
-<section id="bstChapterIntro" class="bst-chapter-intro hidden" aria-label="Kapitel 1.4.5 – Teil A">
-  <div class="bst-chapter-head">
-    <span class="eyebrow">Q1.4.5 · BINÄRE SUCHBÄUME</span>
-    <h2>Suchbäume verstehen, entwickeln und beurteilen</h2>
-    <p><strong>Teil A – Interaktiver Suchbaum-Konstrukteur:</strong> fünf aufeinander aufbauende Aufträge. Anschließend folgen im <strong>Teil B</strong> die sechs bisherigen Aufgaben des Lernlabors.</p>
-    <div class="bst-chapter-stages"><span class="current">Teil A · 5 interaktive Aufträge</span><span>Teil B · 6 Vertiefungsaufgaben</span></div>
-    <p class="bst-visit"><span id="bstVisitCount">0 von 5 Aufträgen geöffnet</span> · Der Besuchsstand ist keine automatische Bewertung.</p>
-  </div>
-  <iframe id="bstFrame" src="suchbaum-konstrukteur/index.html?embedded=1" title="Digitaler Suchbaum-Konstrukteur – fünf interaktive Aufträge" loading="lazy"></iframe>
-  <div class="bst-chapter-bottom"><p>Wenn du Teil A bearbeitet hast, gehe zu den sechs bestehenden Suchbaum-Aufgaben über.</p><button id="bstChapterNext" class="primary">Weiter zu Teil B · Aufgabe 1 von 6 →</button></div>
-</section>
 <main id="labMain">
   <aside class="methods card" aria-label="Methodenverzeichnis">
     <div class="methods-heading"><span class="eyebrow">ZUM NACHSCHLAGEN</span><h2>Methodenverzeichnis</h2><p>Klassen und Signaturen für deine Aufgabe.</p></div>
@@ -60,6 +50,7 @@
     </details>
   </aside>
   <div class="workspace">
+    <aside id="q146-entry" class="q146-entry" hidden><div><strong>1.4.6 · Java-Code-Labor</strong><p>Verfolge den Suchpfad, die Parameterübergabe und die Veränderung der Referenzen. Entwickle anschließend die Java-Anweisungen selbst.</p></div><a href="code-labor-146.html">Code-Labor öffnen →</a></aside>
     <section class="task" aria-labelledby="title">
       <div class="task-location"><span id="topic" class="eyebrow"></span><span id="taskStatus" class="task-status"></span></div>
       <div class="task-heading"><h2 id="title" tabindex="-1"></h2><div class="task-picker"><label for="taskSelect">Aufgabe wechseln</label><select id="taskSelect"></select></div></div>
@@ -89,6 +80,7 @@
 </main>
 <dialog id="helpDialog" aria-labelledby="helpTitle"><section class="help"><div class="dialog-head"><div><span class="eyebrow" id="hintLevel">0 / 4</span><h2 id="helpTitle">Ein Denkanstoß</h2></div><button id="closeHelp" class="icon-button" aria-label="Hinweise schließen">×</button></div><div id="helpText" class="dialog-content"></div><div class="dialog-actions"><button id="closeHelpBottom">Zur Aufgabe</button><button id="nextHint" class="next-button">Nächster Hinweis →</button></div></section></dialog>
 <footer>Lernlabor Q1.4 <span>·</span> verstehen, ausprobieren, weiterlernen <span>·</span> Fortschritt wird in diesem Browser gespeichert.</footer>
+<script src="q146-entry.js"></script>
 <script src="storage.js"></script><script src="java-subset.js"></script><script src="functional-cases.js"></script><script src="java-classes.js"></script><script src="class-cases.js"></script><script src="trie-cases.js"></script><script src="assessment.js"></script><script src="tasks.js"></script><script src="app.js"></script><script src="diagnostic-model.js"></script><script src="diagnose.js"></script>
 </body>
 </html>

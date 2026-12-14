@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const el=document.getElementById('q146-entry');if(!el)return;const refresh=()=>{const label=document.getElementById('chapterLabel');el.hidden=!(label&&label.textContent.includes('1.4.6'));};new MutationObserver(refresh).observe(document.getElementById('chapterLabel'),{childList:true,subtree:true,characterData:true});refresh();});
